@@ -9,3 +9,4 @@ Dogovorena je inicijalna podela posla: ja radim deo sistema namenjen kupcu (regi
 
 
 ## Uros Pesic 1024/2025
+Formiran je tim od tri člana i napravljen je zajednički repozitorijum na GitHub-u. Dogovorena je tema projekta – informacioni sistem za Rent a car agenciju, koja je potom odobrena. Link do repozitorijuma je prosleđen asistentu. Zajedno sa kolegama učestvovao sam u definisanju funkcionalnosti sistema i prepoznavanju osnovnih aktera. Takođe, dogovorena je inicijalna podela zadataka između članova tima kako bi se rad na projektu ravnomerno rasporedio.
