@@ -1,5 +1,5 @@
 ## Andjela Milicevic 1128/2026
-
+Opisani su slucajevi upotrebe kupca: Registracija kupca, Prijava kupca na sistem, Pretraga vozila.
 
 
 ## Luka Adzic 1154/2026
