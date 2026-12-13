@@ -14,4 +14,4 @@ Održan je sync sastanak sa timom na temu ER dijagrama, tokom kojeg je razmotren
 
 
 
-`Planirano za naredni zadatak:` diskusija o arhitekturu sistema
+`Planirano za naredni zadatak:` Diskusija o arhitekturi sistema.
