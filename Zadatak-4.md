@@ -10,5 +10,8 @@ Predlozen je model baze podataka (dodat dijagram klasa podataka). Model obuhvata
 
 
 ## Uros Pesic 1024/2025
+Održan je sync sastanak sa timom na temu ER dijagrama, tokom kojeg je razmotren predloženi model baze podataka i usaglašena struktura baze. Dogovoreno je da se u narednom periodu zakaže sledeći sync sastanak, na kojem će se razgovarati o planiranju arhitekture sistema.
 
-`Planirano za naredni zadatak:`
+
+
+`Planirano za naredni zadatak:` diskusija o arhitekturu sistema
